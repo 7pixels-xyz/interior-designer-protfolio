@@ -52,7 +52,7 @@ const projects = [
 
 export default function Portfolio() {
     return (
-        <section id="portfolio" className="py-24 px-6 bg-[#0A0A0A]">
+        <section id="portfolio" className="py-16 md:py-24 px-5 sm:px-6 bg-[#0A0A0A]">
             <div className="max-w-6xl mx-auto">
                 {/* Header */}
                 <motion.div
@@ -65,13 +65,13 @@ export default function Portfolio() {
                     <p className="text-xs font-sans font-normal tracking-[0.4em] uppercase text-[#9CA3AF] mb-4">
                         Our Work
                     </p>
-                    <h2 className="font-serif text-4xl md:text-5xl text-[#F5F5F5]">
+                    <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl text-[#F5F5F5]">
                         Selected Works
                     </h2>
                 </motion.div>
 
                 {/* 3-column grid */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
                     {projects.map((project, i) => (
                         <motion.div
                             key={project.title}

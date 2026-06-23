@@ -25,7 +25,7 @@ const services = [
 
 export default function Services() {
     return (
-        <section id="services" className="py-24 px-6 bg-[#0A0A0A]">
+        <section id="services" className="py-16 md:py-24 px-5 sm:px-6 bg-[#0A0A0A]">
             <div className="max-w-6xl mx-auto">
                 {/* Section header */}
                 <motion.div
@@ -33,18 +33,18 @@ export default function Services() {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.7, ease: "easeOut" }}
-                    className="mb-20 text-center"
+                    className="mb-12 md:mb-20 text-center"
                 >
                     <p className="text-xs font-sans font-normal tracking-[0.4em] uppercase text-[#9CA3AF] mb-4">
                         Our Expertise
                     </p>
-                    <h2 className="font-serif text-4xl md:text-5xl text-[#F5F5F5]">
+                    <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl text-[#F5F5F5]">
                         Aesthetics Meets Functionality
                     </h2>
                 </motion.div>
 
                 {/* Zig-zag service blocks */}
-                <div className="flex flex-col gap-28 md:gap-36">
+                <div className="flex flex-col gap-16 sm:gap-24 md:gap-36">
                     {services.map((service, index) => {
                         const isEven = index % 2 === 0;
                         return (
@@ -63,7 +63,7 @@ export default function Services() {
                                     <p className="text-xs font-sans font-normal tracking-[0.35em] uppercase text-[#D4AF37] mb-5">
                                         {service.number} / {service.label}
                                     </p>
-                                    <h3 className="font-serif text-3xl md:text-4xl text-[#F5F5F5] mb-5 leading-snug">
+                                    <h3 className="font-serif text-2xl sm:text-3xl md:text-4xl text-[#F5F5F5] mb-4 sm:mb-5 leading-snug">
                                         {service.heading}
                                     </h3>
                                     <div className="w-12 border-t border-[#D4AF37]/50 mb-6" />

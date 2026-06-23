@@ -12,7 +12,7 @@ const publications = [
 
 export default function TrustBar() {
     return (
-        <section className="py-12 px-6 border-t border-b border-white/5 overflow-hidden">
+        <section className="py-8 md:py-12 px-5 sm:px-6 border-t border-b border-white/5 overflow-hidden">
             <div className="max-w-6xl mx-auto flex flex-col items-center gap-8">
                 <motion.p
                     initial={{ opacity: 0 }}

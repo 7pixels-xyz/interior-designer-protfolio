@@ -6,7 +6,7 @@ const navLinks = ["Projects", "Studio", "Services"];
 
 export default function Footer() {
     return (
-        <footer id="about" className="border-t border-white/10 bg-[#0A0A0A] py-16 px-6">
+        <footer id="about" className="border-t border-white/10 bg-[#0A0A0A] py-12 md:py-16 px-5 sm:px-6">
             <div className="max-w-6xl mx-auto">
 
                 {/* About / CTA strip */}
@@ -20,7 +20,7 @@ export default function Footer() {
                     <p className="text-xs font-sans font-normal tracking-[0.4em] uppercase text-[#D4AF37] mb-4">
                         About the Studio
                     </p>
-                    <h2 className="font-serif text-3xl md:text-4xl text-[#F5F5F5] mb-5 leading-snug">
+                    <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl text-[#F5F5F5] mb-4 sm:mb-5 leading-snug">
                         Designs by Shourya
                     </h2>
                     <p className="font-sans font-light text-[#9CA3AF] text-sm leading-7">
